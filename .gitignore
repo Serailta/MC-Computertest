@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+!dist/*.jar
+out/
+
+# 运行目录（runClient/runServer 生成的实例）
+run/
+logs/
+crash-reports/
+saves/
+config/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.ipr
+*.iws
+
+# 本地归档与备份（不入库）
+_local-export/
+_backup_old_jar/
+*.bak
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini

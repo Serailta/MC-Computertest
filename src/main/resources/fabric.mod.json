@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "computertest",
+  "version": "${version}",
+  "name": "ComputerTest",
+  "description": "STA 性能测试：30/60 秒 FPS / 网络 / 硬件采样，NIGHT CITY 诊断卡、危险度评分与本地结果存档。",
+  "authors": ["wong"],
+  "license": "MIT",
+  "icon": "assets/computertest/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.wong.computertest.PerformanceMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
